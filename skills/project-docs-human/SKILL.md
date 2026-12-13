@@ -16,7 +16,7 @@ Read the [shared conventions](../project-docs/references/conventions.md).
 - Add a short explanatory paragraph after the key points when it helps connect causes, relationships, or context. Keep each paragraph focused on one main point and add information rather than repeating the list.
 - Use plain language, explain necessary terms, and connect technical details to their implications. Remove repetition and irrelevant background while preserving essential context, conditions, evidence, and limitations.
 - When revising, simplify and reorganize the body itself; add an overview or reading guide only when navigation still needs one.
-- Explain responsibilities, relationships, and reasons in design documents; provide usable steps and expected results in guides. Choose the structure for the reader rather than forcing a template.
+- Explain responsibilities, relationships, and reasons in design documents; provide usable steps and expected results in guides. For runnable procedures, check commands, options, and expected results against project scripts, configuration, or CLI help. Run them when safe in the available environment, and state when you could not verify a run. Choose the structure for the reader rather than forcing a template.
 - Summarize current status through verified milestones, outcomes, and meaningful blockers. Keep task execution detail in working records.
 
 Check changed claims, examples, and links against their sources. Update the relevant entry point if navigation changes, and report important facts that remain unverified.
