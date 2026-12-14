@@ -107,7 +107,7 @@ py -3 -m unittest discover -s tests -v
 claude plugin validate --strict .
 ```
 
-单元测试检查打包技能、版本一致性和本地 Markdown 链接；它们不能证明 AI 一定会正确执行。行为试用入口见[使用指南](./docs/SKILL.zh-CN.md#试用样例)。
+单元测试检查打包技能、版本一致性和本地 Markdown 文件及标题链接；它们不能证明 AI 一定会正确执行。技能行为评测按[使用指南](./docs/SKILL.zh-CN.md#行为评测)中的三个独立试用案例进行。
 
 ## 许可
 
